@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>samolet</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<div class="card">
+    <h1>🎄 Тайный Санта</h1>
+    <div class="sub">Анонимный обмен подарками</div>
+
+    <!-- Основная форма -->
+    <div class="input-group">
+        <label>👤 Ваше имя</label>
+        <input type="text" id="userName" placeholder="Например, Александр" autocomplete="off">
+    </div>
+
+    <button id="actionBtn">✨ Участвовать / Получить подарок</button>
+
+    <!-- Блок с результатом (кто твой подопечный) -->
+    <div id="resultBlock" class="result-card" style="display: none;">
+        <div id="resultText"></div>
+        <div class="wish-area">
+            <label>🎁 Оставить пожелание для своего Тайного Санты:</label>
+            <input type="text" id="wishInput" placeholder="Напиши, что тебе было бы приятно получить...">
+            <button id="sendWishBtn" class="small-btn">📩 Отправить пожелание</button>
+            <div id="wishMessage" class="message"></div>
+        </div>
+    </div>
+
+    <!-- Дополнительный блок: узнать пожелание друга -->
+    <div class="friend-check">
+        <h3>🔍 Узнать пожелание (для того, кому даришь)</h3>
+        <div class="input-group" style="margin-bottom: 0.8rem;">
+            <label>Имя получателя подарка</label>
+            <input type="text" id="friendName" placeholder="Введи имя из своего задания">
+        </div>
+        <button id="getWishBtn" class="small-btn">📖 Показать пожелание</button>
+        <div id="friendWishResult" style="margin-top: 0.8rem; font-style: italic; background: white; border-radius: 1rem; padding: 0.6rem;"></div>
+    </div>
+    <footer>✨ После регистрации нового участника распределение обновляется для всех автоматически.</footer>
+</div>
+<script src="./script/index.js"></script>
+</body>
+</html>
